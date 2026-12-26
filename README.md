@@ -1,3 +1,5 @@
+> **Deprecated.** This package is no longer maintained. Use the official [`@giphy/react-native-sdk`](https://www.npmjs.com/package/@giphy/react-native-sdk) instead.
+
 # React Native Giphy Modal
 
 ## Giphy modal to select gif made using Giphy Api.
